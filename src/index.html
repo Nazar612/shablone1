@@ -14,7 +14,14 @@
       </div>
     </template>
 
-    <script src="https://cdn.jsdelivr.net/npm/handlebars@latest/dist/handlebars.min.js"></script>
+    <template id="modele2_users">
+      {{#each users}} <li><h1>{{name}}</h1><p>{{age}}</p></li>{{/each}}
+    </template>
+
+    <ul class="list"></ul>
+
+    <ol class="lllliiiist"></ol>
+    
     <script type="module" src="./main.js"></script>
   </body>
 </html>
